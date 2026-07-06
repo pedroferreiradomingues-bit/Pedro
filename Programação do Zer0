@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Programação do Zer0</title>
+        <style>
+            header{
+                background-color: #004691;
+                color: #FFFFFF;
+                text-align: center;
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 16px;
+                border: 5px solid #26adcf;
+            }
+            main{
+                background-color: #FFFFFF;
+                color: #033369;
+                max-width: 1100px;
+                margin: 0 auto;
+                padding: 16px;
+            }
+            img{ 
+            width: 200px;
+            height: 200px;
+
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Aprenda Programação do Zero ao Avançado</h1>
+            <p>Tutoriais gratuitos, projetos práticos e guias completos para iniciar sua carreira na programação.</p>
+        </header>
+        <main>
+            <img 
+            src="imagem-zer0.png" alt="Ilustração isométrica tridimensional de uma estrutura arquitetônica de pedra inspirada na arte de M.C. Escher, representando um centro de computação. No cenário de chaves e escadarias, há circuitos brilhantes na cor azul #096386 que interligam computadores antigos e grandes esculturas dos logotipos do Python, JavaScript e HTML5, com pequenas figuras de pessoas estudando e programando.">
+            <p>Por: Pedro Henrique F. D.</p>
+            <p2>Seja bem-vindo ao Código Fácil, seu portal para aprender programação de forma simples, prática e acessível. Aqui você encontrará conteúdos criados especialmente para iniciantes, com explicações claras, exemplos práticos e guias passo a passo para ajudar no seu aprendizado.
+                
+                Ao longo do site, você aprenderá os fundamentos da programação, incluindo HTML, CSS, JavaScript, Python, Git e GitHub, além de desenvolver projetos reais para colocar seus conhecimentos em prática. Também compartilharemos dicas de carreira, boas práticas de desenvolvimento e recursos úteis para quem deseja entrar no mundo da tecnologia.
+                
+                Nossa missão é tornar o aprendizado da programação mais fácil e ajudar você a dar os primeiros passos rumo à criação de sites, aplicativos e sistemas. Boa jornada e bons estudos! 🚀💻</p2>
+                <h2>O que é programação? </h2>
+
+                <h3>Agora as informações abaixo é para ter um pouco de noção do que é programação e para que serve.</h3>
+
+                Programação é o processo de dar instruções a um computador para que ele execute uma tarefa.<br>
+
+                Uma forma simples de imaginar isso é pensar que o computador é como um cozinheiro que segue exatamente a receita. Se a receita estiver correta, ele faz o prato certo. Se a receita estiver errada ou incompleta, ele não sabe o que fazer. O programa é essa "receita".
+                <br>
+                Exemplo 1: Fazendo um sanduíche<br>
+                <br>
+                Imagine que você queira ensinar um robô a fazer um sanduíche.<br>
+                <br>
+                As instruções poderiam ser:<br>
+                <br>
+                Pegue duas fatias de pão.<br>
+                Coloque queijo.<br>
+                Coloque presunto.<br>
+                Feche o sanduíche.<br>
+                Sirva.<br>
+
+                Isso é parecido com um programa: uma sequência de instruções.<br>
+                <br>
+                Para que serve a programação?<br>
+                <br>
+                A programação serve para criar praticamente tudo o que usamos em computadores, celulares e na internet, como:<br>
+
+                📱 Aplicativos (WhatsApp, Instagram, Uber).<br>
+                🌐 Sites (Google, YouTube, lojas online).<br>
+                🎮 Jogos (Minecraft, Fortnite).<br>
+                🤖 Inteligência Artificial (como o ChatGPT).<br>
+                💳 Sistemas de bancos.<br>
+                🚗 Sistemas de carros modernos.<br>
+                🏥 Sistemas de hospitais.<br>
+                📊 Programas que analisam dados e fazem cálculos.<br>
+                <br>
+                Um exemplo de programação é: 
+            </main>
+            </body>
+</html>
